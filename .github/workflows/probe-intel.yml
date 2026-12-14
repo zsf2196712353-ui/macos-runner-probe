@@ -1,0 +1,10 @@
+name: probe-intel
+on:
+  push:
+  workflow_dispatch:
+jobs:
+  probe:
+    runs-on: macos-26-intel
+    timeout-minutes: 3
+    steps:
+      - run: uname -a; sw_vers; xcodebuild -version
